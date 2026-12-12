@@ -1,43 +1,45 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>一起旅行 · 隐私政策</title>
 <style>
-  body { font-family: -apple-system, "PingFang SC", sans-serif; background: #faf7f2; color: #3a3a3a; margin: 0; line-height: 1.8; }
-  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2em; }
-  a { color: #6b8e5a; } .en { color: #8a8a8a; font-size: .9em; }
+:root{color-scheme:light dark;--paper:#fffbef;--ink:#342a20;--link:#774609;--rule:#cfb789}
+@media(prefers-color-scheme:dark){:root{--paper:#211d18;--ink:#fff2d5;--link:#fcce83;--rule:#856d47}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.75 system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:2rem 1.25rem 4rem}
+nav{display:flex;flex-wrap:wrap;gap:1rem;border-bottom:1px solid var(--rule);padding-bottom:1rem}
+a{color:var(--link);text-underline-offset:.2em}
+h1,h2{line-height:1.4;font-family:ui-serif,serif} h1{font-size:1.8rem} h2{font-size:1.2rem;margin-top:2rem}
+section{margin-top:2.5rem;border-top:1px solid var(--rule)}
 </style>
 </head>
-<body>
-<main>
+<body><main>
+<nav><a href="index.html">一起旅行 · Support</a><a href="privacy.html">隐私政策 · Privacy</a><a href="#en" lang="en">English</a></nav>
 <h1>一起旅行 · 隐私政策</h1>
-<p>最近更新：2026-11-17</p>
-
-<h2>总则</h2>
-<p>「一起旅行」不要求注册账号，不包含广告，也不内置任何第三方统计分析 SDK。你的旅行数据默认保存在你自己的设备上。</p>
-
-<h2>iCloud 同步与共享</h2>
-<p>当你选择开启同步或邀请同伴共享行程时，相关内容会通过你的 iCloud 账号（Apple CloudKit）在你的设备与被邀请同伴的设备之间同步。数据关联你的 Apple ID，开发者无法读取这些内容。若不开启，所有数据仅保存在本机。</p>
-
-<h2>照片与相机</h2>
-<p>仅在你主动拍照或选择导入照片时访问，用于把照片加入旅行手帐，并读取照片自带的拍摄时间与地点信息以自动整理时间线。照片不会离开你的设备（除非你开启 iCloud 同步）。</p>
-
-<h2>麦克风与语音识别</h2>
-<p>仅在你使用「说一段话生成行程」时启用，语音在设备本地转写为文字，录音与识别结果不上传。</p>
-
-<h2>定位</h2>
-<p>仅在你使用「速记」时读取当前地理位置并附在手帐条目上。可以随时在系统设置中关闭。</p>
-
-<h2>开发者接触的数据</h2>
-<p>开发者不收集、不存储、不追踪任何个人数据。App 内无广告、无内购、无第三方 SDK 数据上报。</p>
-
-<h2>联系</h2>
-<p>zylcold@icloud.com</p>
-
-<p class="en">This app requires no account, contains no ads and no third-party analytics. Data stays on device; optional iCloud sync (via your own Apple ID) is used only when enabled. Photos, microphone/speech and location are accessed on demand for journal features only. The developer collects no personal data. Contact: zylcold@icloud.com</p>
-</main>
-</body>
+<p>更新于 2026 年 12 月 12 日</p>
+<p>无需注册。应用无广告、无第三方统计或跨应用追踪。开发者不运营保存你手帐内容的服务器。</p>
+<h2>本机与 iCloud</h2>
+<p>手帐保存在设备上。登录 iCloud 且服务可用时，旅行和相关记录会通过 Apple CloudKit 自动同步。应用使用 iCloud 提供的标识来区分记录作者。接受邀请后，成员按权限查看或编辑共享内容。示例手帐、导入的素材原件和标记为个人的资料保存在本机。</p>
+<p>在共享旅行中，行程、足迹、自制图章、贴纸和跨页装饰可供同行者查看。选择共享影像会提供优化副本、缩略图、拍摄时间及可用的地点信息。花费与资料默认仅自己可见。共享前请确认内容适合所有成员查看。</p>
+<h2>设备权限与地图</h2>
+<p>拍照和导入时使用相机或所选照片、视频。照片信息读取、图像识别和语音转写在设备上进行。语音输入需要麦克风及语音识别权限。授权后，速记等功能可使用当前位置。地点搜索、地址解析和路线查询会使用 Apple 地图服务。可在系统设置中管理权限。</p>
+<h2>购买、诊断与联系</h2>
+<p>可选的月付和年付会员由 App Store 处理。应用通过 StoreKit 核实订阅权益及试用资格，开发者不接收银行卡信息。本机诊断日志包含版本、同步状态和错误代码，可在设置中清空或主动导出。联系支持时，你发送的邮箱、正文和附件用于处理请求。请勿附带无关个人信息。</p>
+<h2>保留与删除</h2>
+<p>可在应用中删除自己创建的手帐或停止共享。删除会随 iCloud 同步。退出共享旅行后，已贡献的共享内容仍留在旅行中，本机保留的私人资料可在设置中删除。关于支持邮件的查阅或删除，请联系 <a href="mailto:zylcold@icloud.com">zylcold@icloud.com</a>。</p>
+<section id="en" lang="en"><h1>Together privacy policy</h1>
+<p>Updated December 12, 2026</p>
+<p>No registration, ads, third-party analytics or cross-app tracking. The developer does not host your journals.</p>
+<h2>Device and iCloud</h2>
+<p>Journals are stored locally. When you are signed in and iCloud is available, trips and related records sync automatically via Apple CloudKit. An iCloud identifier distinguishes contributors. Invitees can view or edit shared records according to permissions. The sample, imported originals and personal documents stay on your device.</p>
+<p>In a shared trip, members can see plans, visits, custom stamps, stickers and spread decorations. Sharing media includes optimized copies, thumbnails, capture time and available location metadata. Expenses and documents are private by default.</p>
+<h2>Permissions and maps</h2>
+<p>Capture and import use the camera or selected photos and videos. Photo metadata, image recognition and speech transcription are processed on device. Voice input uses microphone and speech recognition permissions. With permission, features such as quick notes can use your location. Place searches, geocoding and routing use Apple Maps services. Manage permissions in iOS Settings.</p>
+<h2>Purchases, diagnostics and support</h2>
+<p>The App Store handles optional monthly and yearly subscriptions. StoreKit checks membership and trial eligibility. The developer does not receive card details. Local logs include version, sync status and error codes. Clear or voluntarily export them in Settings. Support uses your email address, message and attachments to handle your request. Please omit unrelated personal information.</p>
+<h2>Retention and deletion</h2>
+<p>You can delete journals you own or stop sharing. Deletions sync via iCloud. When you leave a trip, shared contributions remain in it. Delete retained personal files in Settings. To access or delete support correspondence, contact <a href="mailto:zylcold@icloud.com">zylcold@icloud.com</a>.</p></section>
+</main></body>
 </html>
